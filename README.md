@@ -1,6 +1,6 @@
 # Hi, I'm Ayaan 👋
 
-I'm a junior studying Statistics & Data Science at UCLA, after transferring from Las Positas College. Most of my hands-on experience comes from the Las Positas Data Science Club, where I served on the board, taught members Python, and helped build Hawk Navigator, an AI chatbot that is now live on the college's website.
+I'm a junior studying Statistics & Data Science at UCLA. Most of my hands-on experience comes from serving on the board of a Data Science Club, where I taught members Python and helped build Hawk Navigator, an AI chatbot that is now live on the Las Positas College website.
 
 I'm most interested in using data to answer real business and product questions: figuring out what the numbers say, why it matters, and what to do next. I'm working toward a career in data science and analytics.
 
